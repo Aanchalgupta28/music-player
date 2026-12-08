@@ -412,6 +412,39 @@ a{
 }
 
 
+@media (max-width:857px){
+  .controls{
+    display: none;
+  }
+}
+
+@media (max-width:735px){
+  .sidebar{
+    display: none;
+  }
+}
+@media(max-width:500px){
+  .album{
+    display: none;
+  }
+  .player{
+    width: 100%;
+  }
+  .card{
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
