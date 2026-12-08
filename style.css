@@ -433,6 +433,10 @@ a{
   .card{
     width: 100%;
   }
+  .headings{
+    font-size: 0.9rem;
+  }
+  
 }
 
 
