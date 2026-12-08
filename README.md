@@ -2,7 +2,7 @@
 
 A front-end clone of the Spotify Web Player interface, built with pure HTML and CSS.
 
-🔗 **Live Demo:** https://aanchalgupta28.github.io/spotify-clone/
+🔗 **Live Demo:** https://aanchal-spotify-clone.netlify.app/
 
 ## ✨ Features
 
