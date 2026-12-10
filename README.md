@@ -2,8 +2,6 @@
 
 A responsive front-end practice project inspired by a popular music streaming web player, built with pure **HTML** and **CSS**.
 
-🔗 **Live Demo:**  https://aanchalgupta28.github.io/music-player/
-
 ## ✨ Features
 
 - Dark themed music player interface
