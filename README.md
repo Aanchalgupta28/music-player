@@ -1,41 +1,47 @@
-# 🎵 Spotify Clone (Web Player UI)
+# 🎵 Music Player 
 
-A front-end clone of the Spotify Web Player interface, built with pure HTML and CSS.
+A responsive front-end practice project inspired by a popular music streaming web player, built with pure **HTML** and **CSS**.
 
-🔗 **Live Demo:** https://aanchal-music-player.netlify.app/
+🔗 **Live Demo:**  https://aanchalgupta28.github.io/music-player/
 
 ## ✨ Features
 
-- Spotify-style dark theme
-- Sidebar with navigation and "Your Library" section
+- Dark themed music player interface
+- Sidebar with navigation and a library section
 - Sticky top navigation bar
-- Playlist cards: Recently Played, Trending Now, Featured Charts
-- Bottom music player bar (UI only)
-- Footer with links, social icons, and legal info
+- Playlist cards in multiple sections
+- Bottom music player bar with controls and a progress slider (UI only)
+- Footer with links, social icons and legal info
+- Responsive layout for tablet and mobile screens
 
 ## 🛠️ Built With
 
 - HTML5
-- CSS3 (Flexbox, Grid)
+- CSS3 (Flexbox, Grid, media queries)
 - Font Awesome
 - Google Fonts (Montserrat)
 
 ## 🚀 Getting Started
 
-1. Download or clone this repository.
+1. Download this repository (green **Code** button, then **Download ZIP**) and extract it.
 2. Open `index.html` in your browser.
+
+No installation needed.
 
 ## 🔮 Future Improvements
 
-- Make the music player functional with JavaScript
-- Improve responsiveness for tablets and mobiles
+- Make the music player functional with JavaScript (play, pause, progress)
 - Add search functionality
+- Improve accessibility
 
 ## ⚠️ Disclaimer
 
-This project is for educational purposes only. It is not affiliated with Spotify. All trademarks belong to their respective owners.
+This project is for educational purposes only. It is not affiliated with or endorsed by any brand. It has no login, forms or data collection. All trademarks belong to their respective owners.
 
 ## 👤 Author
 
 **Aanchal Gupta**
 GitHub: [@Aanchalgupta28](https://github.com/Aanchalgupta28)
+
+
+
