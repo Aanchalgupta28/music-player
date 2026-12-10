@@ -432,6 +432,7 @@ a{
   }
   .card{
     width: 100%;
+    margin-left:0;
   }
   .headings{
     font-size: 0.9rem;
